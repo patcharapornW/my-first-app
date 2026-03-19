@@ -1,0 +1,7 @@
+<!-- เรียกใช้ layout -->
+@extends('layouts.main')
+
+<!-- ส่วนที่จะแสดง ณ ตำแหน่ง yield -->
+@section('content')
+    <h1> Welcome to DTI-SAU</h1>
+@endsection
